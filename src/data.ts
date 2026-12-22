@@ -24,11 +24,13 @@ export const ORG = {
 // Vision, Qubit and Spectra are named by their own page titles and linked at
 // their live addresses: their sources are not in this organization, so there
 // is no repository to point at.
+// The Agentic Perception note is its technical note on Zenodo, linked by its concept DOI.
 export const NAV = [
   { label: 'Read the manifesto', href: '#manifesto' },
   { label: 'Explore the showcases', href: '/showcase/' },
   { label: 'Explore Agentic Vision', href: 'https://vision.agenticdatasets.org/' },
   { label: 'Explore Agentic Perception', href: 'https://perception.agenticdatasets.org/' },
+  { label: 'Read the Agentic Perception note', href: 'https://doi.org/10.5281/zenodo.25536042' },
   { label: 'Explore Agentic Spectra', href: 'https://spectra.agenticdatasets.org/' },
   { label: 'Explore Agentic Qubit', href: 'https://qubit.agenticdatasets.org/' },
   { label: 'Read the specification', href: '/reference/' },
